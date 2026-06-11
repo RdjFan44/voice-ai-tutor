@@ -1,0 +1,5 @@
+openai-whisper==20250625
+edge-tts==7.2.8
+PyAudio==0.2.14
+torch
+numpy
